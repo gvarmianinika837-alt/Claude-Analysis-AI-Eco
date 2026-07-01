@@ -1,39 +1,29 @@
 # Events Timeline
 
-Use this file to document business events that explain performance.
+## June 2026
 
-## Known June 2026 events
-
-### 2026-06-03
-Affirm payment method activated.
-
+### 2026-06-03 — Affirm activated
 Expected impact:
-- Higher AOV
-- Better premium product adoption
-- Potential CVR lift
+- AOV increase
+- Premium product adoption
+- CVR lift
 
-### 2026-06-04
-Beyond Page Test.
-
+### 2026-06-04 — Beyond Page Test
 Expected impact:
-- Product page CVR changes
-- Beyond sales changes
+- Beyond CVR and product page performance change
 
-### 2026-06-15 to 2026-06-22
-Father's Day Sale.
-
+### 2026-06-15 to 2026-06-22 — Father's Day Sale
 Expected impact:
-- Higher revenue
-- Higher CVR
-- Lower CPA
-- Stronger paid media performance
+- Revenue increase
+- Orders increase
+- CVR increase
+- CPA decrease
+- Stronger ROAS
 
-### 2026-06-23 to 2026-06-26
-Prime Day Sale.
-
+### 2026-06-23 to 2026-06-26 — Prime Day Sale
 Expected impact:
+- Higher intent
 - Higher sessions
-- Higher purchase intent
-- Possible AOV / discount effect
+- Possible discount-driven AOV change
 
-Always compare promotional periods separately from normal periods.
+Always compare promo days separately from normal days.
